@@ -1,0 +1,27 @@
+/* style.css - estilos específicos e animações */
+.celula{
+  min-width:44px;min-height:44px;border-radius:8px;display:flex;align-items:center;justify-content:center;
+  font-weight:800;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.008));
+  border:1px solid rgba(255,255,255,0.02);position:relative;transition:transform .18s ease, box-shadow .18s ease;
+  color:var(--texto)
+}
+.celula.atual{
+  transform:translateY(-6px);
+  box-shadow:0 12px 30px rgba(124,58,237,0.12), inset 0 0 24px rgba(6,182,212,0.03);
+  outline:2px solid rgba(124,58,237,0.22);
+}
+.celula.ignorado{opacity:0.35;font-weight:600}
+.celula.espaco{font-size:0.9rem;color:var(--muted)}
+.resultado.reconhecido{background:linear-gradient(90deg, rgba(124,58,237,0.08), rgba(6,182,212,0.06));color:var(--neon-2);border:1px solid rgba(6,182,212,0.12)}
+.resultado.rejeitado{background:linear-gradient(90deg, rgba(239,68,68,0.04), rgba(255,255,255,0.01));color:#ff7b7b;border:1px solid rgba(239,68,68,0.08)}
+.log .linha{padding:6px 8px;border-radius:6px;margin-bottom:6px;background:rgba(255,255,255,0.01);border:1px solid rgba(255,255,255,0.01)}
+kbd{background:rgba(255,255,255,0.03);padding:4px 6px;border-radius:6px;border:1px solid rgba(255,255,255,0.02)}
+/* pequenas transições para botões */
+button{transition:transform .12s ease}
+button:active{transform:translateY(1px)}
+/* responsividade */
+@media (max-width:860px){
+  .conteudo{flex-direction:column}
+  .sidebar{width:100%;order:2;display:flex;flex-direction:row;overflow:auto}
+  .main-area{order:1}
+}

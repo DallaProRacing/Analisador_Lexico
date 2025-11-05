@@ -1,0 +1,138 @@
+/* main.css - layout clean (fundo branco) */
+:root{
+  --bg: #ffffff;
+  --card: #ffffff;
+  --bordas: #e6eef6;
+  --texto: #0b1320;
+  --muted: #53606a;
+  --primario: #6b46c1;
+  --secundario: #0ea5a4;
+  --danger: #ef4444;
+  --radius: 10px;
+  --gap: 14px;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+}
+*{box-sizing:border-box}
+html,body
+{   height:100%;
+    margin:0;
+    background:var(--bg);
+    color:var(--texto)}
+
+.container
+{   max-width:auto;
+    margin:18px auto;
+    padding:25px}
+
+.topo
+{   display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:16px}
+
+.titulo h1
+{   margin:0;
+    font-family:'Orbitron', monospace;
+    font-weight:400;
+    color:var(--primario)}
+
+.sub
+{   color:var(--muted);
+    margin-top:6px}
+
+.acoes-topo .btn
+{   padding:8px 12px;
+    border-radius:8px;
+    border:1px solid var(--bordas);
+    cursor:pointer}
+
+.conteudo
+{   display:flex;
+    gap:18px}
+
+.col-esquerda
+{   flex:0 0 360px;
+    display:flex;
+    flex-direction:column;
+    gap:12px}
+.col-direita{flex:1;display:flex;flex-direction:column;gap:12px}
+.card{background:var(--card);border:1px solid var(--bordas);padding:14px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(11,19,32,0.04)}
+.card.grande{min-height:320px}
+.card.pequeno{max-width:360px}
+h2{margin-top:0}
+.controle{display:flex;gap:10px;margin-top:8px}
+.controle input{flex:1;padding:10px 12px;border:1px solid var(--bordas);border-radius:8px;outline:none}
+.btn{padding:8px 12px;border-radius:8px;border:1px solid var(--bordas);background:transparent;cursor:pointer}
+.btn.primary{background:linear-gradient(90deg,var(--primario),var(--secundario));color:white;border:0;font-weight:700}
+.btn.danger{background:var(--danger);color:white;border:0;font-weight:700}
+.chips{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#f2f7fb;padding:8px 10px;border-radius:999px;border:1px solid var(--bordas);font-weight:600;color:var(--texto);display:inline-flex;align-items:center;gap:8px}
+.chip .remover{background:transparent;border:none;color:var(--danger);cursor:pointer;font-weight:700}
+.resultado{margin-top:12px;padding:10px;border-radius:8px;border:1px dashed var(--bordas);color:var(--muted)}
+.muted{color:var(--muted)}
+.rodape{text-align:center;margin-top:16px;color:var(--muted);font-size:0.9rem}
+
+/* ==== AJUSTES NOVOS PARA O AUTOMATO ==== */
+
+/* Linhas da tabela em destaque durante o teste */
+.verde {
+  background-color: #d3f9d8 !important; /* verde suave */
+  transition: background-color 0.3s;
+}
+
+.vermelho {
+  background-color: #ffd6d6 !important; /* vermelho claro */
+  transition: background-color 0.3s;
+}
+
+/* Overlay colorido sobre o input de teste */
+#inputTestar {
+  position: relative;
+  z-index: 5;
+  color: transparent; /* texto fica invisível */
+  text-shadow: 0 0 0 #0000; /* remove sombra visível */
+}
+
+#overlayInput {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  pointer-events: none;
+  white-space: pre;
+  font-size: inherit;
+  font-family: inherit;
+  line-height: 1.2em;
+}
+
+/* Ajustes de resultado do teste */
+.resultado.reconhecido {
+  border: 1px solid #16a34a;
+  color: #16a34a;
+  background-color: #e7f9ee;
+}
+
+.resultado.rejeitado {
+  border: 1px solid #dc2626;
+  color: #dc2626;
+  background-color: #fde8e8;
+}
+
+.resultado.danger {
+  border: 1px solid #ca8a04;
+  color: #92400e;
+  background-color: #fef9c3;
+}
+
+/* Linhas de estados da tabela (para melhor visibilidade dos destaques) */
+.tab-tabela tr {
+  transition: background-color 0.3s;
+}
+
+/* responsivo */
+@media (max-width:900px){
+  .conteudo{flex-direction:column}
+  .col-esquerda{width:100%;flex:0 0 auto}
+}
+.chip.verde { background-color: #c8e6c9; color: #256029; }
+.chip.vermelho { background-color: #ffcdd2; color: #c62828; }

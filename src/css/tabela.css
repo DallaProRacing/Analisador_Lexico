@@ -1,0 +1,11 @@
+/* tabela.css - estilos da tabela de transições */
+.tabela-container{overflow:auto;border-radius:8px;border:1px solid #eef3f7;padding:8px;background:#fbfdff}
+.tab-tabela{border-collapse:collapse;width:100%;min-width:900px}
+.tab-tabela th, .tab-tabela td{border:1px solid #f0f4f6;padding:8px;text-align:center;font-family:monospace}
+.tab-tabela th{background:#f7fafc;color:#24303a;position:sticky;top:0;z-index:2}
+.estado-inicial{background:#e9f5ff}
+.estado-final{background:#fff7ec}
+.estado-erro{background:#fff1f0;color:#7a2a2a}
+.nome-estado{font-weight:700}
+.pequeno{font-size:0.85rem;padding:6px}
+.sigla{font-weight:700;color:#334155}

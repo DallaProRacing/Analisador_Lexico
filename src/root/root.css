@@ -1,0 +1,22 @@
+/* root.css*/
+:root{
+  --bg-escuro: #070617;
+  --surface: rgba(255,255,255,0.04);
+  --neon-1: #7c3aed;
+  --neon-2: #06b6d4;
+  --texto: #e6eef6;
+  --muted: #98a4b3;
+  --glass: rgba(255,255,255,0.03);
+  --radius: 12px;
+  --gap: 14px;
+  --sombra: 0 10px 30px rgba(2,6,23,0.65);
+  --glass-border: 1px solid rgba(255,255,255,0.04);
+}
+
+/* helpers */
+.hidden{display:none}
+.kbd{font-family:var(--fonte-system);
+    padding:4px 6px;
+    border-radius:6px;
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(255,255,255,0.02)}

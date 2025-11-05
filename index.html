@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Analisador Léxico — V2</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@400;700&display=swap">
+  <link rel="stylesheet" href="src/css/main.css">
+  <link rel="stylesheet" href="src/css/tabela.css">
+</head>
+<body>
+  <main class="container">
+    <header class="topo">
+      <div class="titulo">
+        <h1>Analisador Léxico — Construção de Autômato</h1>
+        <p class="sub">Adicione palavras para construir o autômato; depois teste palavras para verificar pertencimento.</p>
+      </div>
+      <div class="acoes-topo">
+        <button id="btnApagar" class="btn danger">Apagar Tabela</button>
+      </div>
+    </header>
+
+    <section class="conteudo">
+      <div class="col-esquerda">
+        <div class="card">
+          <h2>Adicionar palavras</h2>
+          <p>Digite uma ou várias palavras (separadas por espaço ou vírgula) e clique em <strong>Adicionar</strong>. Apenas letras minúsculas a‑z serão consideradas.</p>
+          <div class="controle">
+            <input id="inputAdicionar" placeholder="ex.: teste, abc, palavra" />
+            <button id="btnAdicionar" class="btn primary">Adicionar</button>
+          </div>
+          <div id="palavrasAdicionadas" class="chips"></div>
+        </div>
+
+        <div class="card">
+          <h2>Testar palavras</h2>
+          <p>Digite uma palavra para verificar se pertence ao autômato atual.</p>
+          <div class="controle">
+            <input id="inputTestar" placeholder="ex.: teste" />
+            <button id="btnTestar" class="btn">Buscar</button>
+          </div>
+          <div id="resultadoTeste" class="resultado">Nenhum teste ainda.</div>
+          <div id="palavrasTestadas" style="margin-top:10px;"></div>
+        </div>
+        
+
+      </div>
+
+      <div class="col-direita">
+        <div class="card grande">
+          <h2>Tabela de transições (δ)</h2>
+          <div id="tabelaContainer" class="tabela-container">
+            <p class="muted">Nenhuma palavra adicionada. A tabela aparecerá aqui.</p>
+          </div>
+        </div>
+
+        <div class="card pequeno">
+          <h3>Informações</h3>
+          <ul>
+            <li>Alfabeto: <code>a</code> a <code>z</code> (minúsculas)</li>
+            <li>Separador: espaço ou virgula </li>
+            <li>Estados são numerados de <code>q0</code> (inicial) até <code>qN</code></li>
+            <li>Estados finais são marcados com <strong>*</strong> (ex.: <code>*q3</code>)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer >
+      
+    </footer>
+  </main>
+
+  <script src="src/js/main.js"></script>
+</body>
+</html>
